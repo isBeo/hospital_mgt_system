@@ -145,3 +145,87 @@ This roadmap will guide my progress and help me stay consistent.
 ---
 
 ✅ Following this roadmap will ensure I’m confident with PostgreSQL **in under a month** while actively applying what I learn in my **HMS project**.  
+
+
+# 🐘 My PostgreSQL Learning & Building Plan for HMS
+
+I’ve decided that instead of finishing all the learning first, I will **learn PostgreSQL step by step and immediately apply each lesson in my Hospital Management System (HMS)**.  
+This way, my project grows as my knowledge grows.  
+
+---
+
+## **Phase 1 – Foundations (Week 1)**
+
+1. **Installing PostgreSQL**  
+   I will install PostgreSQL locally and get familiar with pgAdmin and the psql CLI.  
+   👉 *At the same time, I will create my HMS database (`hms_db`) as my playground.*  
+
+2. **Basic SQL Queries**  
+   While learning how to `CREATE TABLE`, `INSERT`, `SELECT`, `UPDATE`, and `DELETE`,  
+   👉 *I will set up my first HMS tables: `patients`, `doctors`, and `appointments`, and insert sample data.*  
+
+3. **Schema & Data Types**  
+   As I practice different data types (`TEXT`, `INTEGER`, `DATE`) and constraints (`NOT NULL`, `UNIQUE`),  
+   👉 *I will apply them in HMS — for example, making patient emails unique and ensuring appointment dates cannot be null.*  
+
+---
+
+## **Phase 2 – Relationships & Reports (Week 2)**
+
+4. **Relationships & Joins**  
+   While learning about `PRIMARY KEY`, `FOREIGN KEY`, and joins,  
+   👉 *I will connect my HMS tables: patients ↔ appointments ↔ doctors, and test queries like “list all appointments for a doctor.”*  
+
+5. **Aggregations & Grouping**  
+   As I study `COUNT`, `SUM`, and `GROUP BY`,  
+   👉 *I will build HMS queries such as “appointments per doctor this week” and “total patients registered per month.”*  
+
+6. **Indexes & Performance**  
+   While exploring indexes,  
+   👉 *I will add an index on `appointment_date` to make searching schedules in HMS faster.*  
+
+---
+
+## **Phase 3 – Intermediate SQL (Weeks 3–4)**
+
+7. **Transactions & ACID**  
+   As I learn transactions with `BEGIN`, `COMMIT`, and `ROLLBACK`,  
+   👉 *I will wrap the HMS appointment booking flow in a transaction — so if one step fails, everything rolls back safely.*  
+
+8. **Views & Functions**  
+   While learning to create views and use functions,  
+   👉 *I will make a `doctor_schedule` view in HMS that shows each doctor and their appointments in one query.*  
+
+9. **Migrations & Version Control**  
+   As I explore schema migrations with tools (Prisma, Knex, Sequelize, or Flyway),  
+   👉 *I will start managing HMS schema changes properly — for example, when I introduce a new `billing` table.*  
+
+---
+
+## **Phase 4 – Advanced Topics (After Core Features Work)**
+
+10. **Security**  
+    As I learn Postgres roles and permissions,  
+    👉 *I will enforce that patients can only see their own records in HMS.*  
+
+11. **Backup & Restore**  
+    While practicing `pg_dump` and `pg_restore`,  
+    👉 *I will regularly back up my HMS database to avoid losing project data.*  
+
+12. **Optimization**  
+    As I explore query optimization using `EXPLAIN` and `ANALYZE`,  
+    👉 *I will fine-tune HMS queries like generating billing reports or appointment analytics.*  
+
+---
+
+## 📅 Timeline for Learning & Building
+
+- **Week 1** → Learn basics + build initial HMS tables & CRUD.  
+- **Week 2** → Learn relationships + add real reporting queries to HMS.  
+- **Weeks 3–4** → Learn transactions, views, migrations + strengthen HMS backend.  
+- **Afterwards** → Learn advanced topics (security, backups, optimization) while polishing HMS.  
+
+---
+
+✅ This way, my HMS won’t wait until I “finish learning PostgreSQL.”  
+Instead, I will **learn and build simultaneously** — turning my project itself into the best classroom.  
