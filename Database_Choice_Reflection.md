@@ -61,3 +61,87 @@ This decision is more than just picking a database.
 It’s about **growing my skills** while building a project that truly demonstrates what I can do.  
 By the time this HMS goes live, I’ll not only have a working system but also stronger database expertise that I can showcase.  
 
+
+
+# 🐘 PostgreSQL Learning Roadmap
+
+As part of building my **Hospital Management System (HMS)**, I am committing to learning PostgreSQL properly.  
+This roadmap will guide my progress and help me stay consistent.  
+
+---
+
+## **Phase 1 – Foundations (1 week)**
+
+1. **Install PostgreSQL + Tools**  
+   - Install PostgreSQL locally (Windows/Linux/Mac).  
+   - Explore **pgAdmin** GUI and **psql** CLI.  
+
+2. **Basic SQL Queries**  
+   - Learn: `CREATE DATABASE`, `CREATE TABLE`.  
+   - Practice: `INSERT`, `SELECT`, `UPDATE`, `DELETE`.  
+   - Use `WHERE`, `ORDER BY`, `LIMIT` for filtering.  
+
+3. **Schema & Data Types**  
+   - Core types: `TEXT`, `INTEGER`, `BOOLEAN`, `DATE/TIME`.  
+   - Constraints: `NOT NULL`, `UNIQUE`, `DEFAULT`.  
+
+---
+
+## **Phase 2 – Core Relational Concepts (1 week)**
+
+4. **Relationships & Joins**  
+   - Define `PRIMARY KEY` & `FOREIGN KEY`.  
+   - Practice `INNER JOIN`, `LEFT JOIN`, `RIGHT JOIN`.  
+   - Apply Many-to-One (Patients → Doctors) & Many-to-Many (Doctors ↔ Appointments).  
+
+5. **Aggregations & Grouping**  
+   - Functions: `COUNT`, `SUM`, `AVG`, `MIN`, `MAX`.  
+   - Use `GROUP BY` and `HAVING`.  
+
+6. **Indexes & Query Performance**  
+   - Create indexes for faster lookups.  
+   - Understand how indexes affect performance.  
+
+---
+
+## **Phase 3 – Intermediate SQL (1–2 weeks)**
+
+7. **Transactions & ACID**  
+   - Learn `BEGIN`, `COMMIT`, `ROLLBACK`.  
+   - Understand why ACID matters in healthcare data.  
+
+8. **Views & Functions**  
+   - Reusable queries with `CREATE VIEW`.  
+   - Learn basic built-in functions.  
+
+9. **Migrations & Version Control**  
+   - Use migration tools (Prisma, Sequelize, Knex, or Flyway).  
+   - Track schema changes alongside backend code.  
+
+---
+
+## **Phase 4 – Advanced Concepts (Optional / Later)**
+
+10. **Security**  
+    - Role management with `GRANT` and `REVOKE`.  
+    - Row-level security for sensitive patient data.  
+
+11. **Backup & Restore**  
+    - Use `pg_dump` and `pg_restore`.  
+    - Learn disaster recovery basics.  
+
+12. **Optimization**  
+    - Use `EXPLAIN` / `ANALYZE` to debug slow queries.  
+    - Explore partitioning and advanced indexing.  
+
+---
+
+## 📅 Suggested Timeline
+
+- **Week 1–2** → Foundations + Core SQL  
+- **Week 3–4** → Intermediate SQL + Integrate with backend APIs  
+- **Beyond** → Advanced topics as needed  
+
+---
+
+✅ Following this roadmap will ensure I’m confident with PostgreSQL **in under a month** while actively applying what I learn in my **HMS project**.  
